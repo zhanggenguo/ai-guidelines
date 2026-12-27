@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "templateOnly": true,
+  "projectName": "REPLACE_PROJECT_NAME",
+  "session": {
+    "contentDirectory": "REPLACE_TASK_SUBDIRECTORY",
+    "allowNewRootFiles": false
+  },
+  "source": {
+    "backendSolutionPath": "REPLACE_BACKEND_SOLUTION_PATH",
+    "frontendDirectory": "REPLACE_FRONTEND_DIRECTORY",
+    "sharedDirectory": "REPLACE_SHARED_DIRECTORY"
+  },
+  "backend": {
+    "run": {
+      "enabled": false,
+      "system": "REPLACE_TARGET_OS",
+      "host": "REPLACE_HOST",
+      "directory": "REPLACE_REMOTE_PROGRAM_DIRECTORY",
+      "command": "REPLACE_START_COMMAND",
+      "apiBaseUrl": "REPLACE_BACKEND_URL",
+      "healthCheckPath": "REPLACE_HEALTH_PATH",
+      "credentialReference": "REPLACE_SECURE_CREDENTIAL_REFERENCE"
+    },
+    "deployment": {
+      "enabled": false,
+      "allowedFiles": [],
+      "requireConfirmationForOtherFiles": true,
+      "replaceWholeDirectory": false,
+      "recoveryProcedure": "REPLACE_RECOVERY_DOCUMENT"
+    }
+  },
+  "frontend": {
+    "run": {
+      "enabled": false,
+      "command": "REPLACE_FRONTEND_START_COMMAND",
+      "url": "REPLACE_FRONTEND_URL",
+      "backendConnectionConfig": "REPLACE_CONNECTION_CONFIG_LOCATION"
+    }
+  },
+  "validation": {
+    "enabled": false,
+    "phaseAuthorization": "NOT_GRANTED_BY_TEMPLATE",
+    "evidenceDirectory": "REPLACE_TASK_SUBDIRECTORY/verification",
+    "checks": []
+  }
+}

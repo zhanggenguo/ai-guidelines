@@ -1,0 +1,116 @@
+{
+  "bundle": "AI规则文档集合",
+  "version": "1.1",
+  "createdAt": "2026-12-27T19:11:53+08:00",
+  "fileCountIncludingManifest": 22,
+  "manifestSelfExcludedFromHashes": true,
+  "realWorkflowExcluded": true,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 4483,
+      "sha256": "171074add94dbe8770e7f6c79c26a1e9ad4a2d6608ed26b3fbfb4d7bea5eec7e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4926,
+      "sha256": "ee8fdef58e56cbcdcaf3c3b725a3e51608c8d01588ea7ad036f55266c074130c"
+    },
+    {
+      "path": "打包检查记录.md",
+      "bytes": 1236,
+      "sha256": "2fbc910372c1bbede437b51caf9e61f4575f87d8685d57ef203073cb394d04f7"
+    },
+    {
+      "path": "技术栈规范/Vue专用规范.md",
+      "bytes": 1944,
+      "sha256": "f3d9b6a2edb1b31101053d352661607a1b5353a6db0320f3eabb6b054813d856"
+    },
+    {
+      "path": "来源索引.md",
+      "bytes": 2018,
+      "sha256": "f255e5b42f325435e49bf7f30798d64a28a657afe9471f84845de9f81fd307c9"
+    },
+    {
+      "path": "模板/component.types.ts",
+      "bytes": 1611,
+      "sha256": "403f11299d9d2379e0ad7b9b0827aced6e6ecb8664afcbfc369c5b41ee3d4975"
+    },
+    {
+      "path": "模板/workflow.example.json",
+      "bytes": 1385,
+      "sha256": "7f5781b00c65e9c9845a3ce82d2f6d3aef56826d6d9aa2c60b39dce2f1fb6ac0"
+    },
+    {
+      "path": "模板/复用清单与变更确认.md",
+      "bytes": 1304,
+      "sha256": "cf0f54f97b586de5a014d13e620cca38851b57da553081067f43e2439e5d6bdf"
+    },
+    {
+      "path": "模板/开发前置说明.md",
+      "bytes": 2603,
+      "sha256": "75276085ea07b50a6ba3f448bb166839600fb5c222ac578ffd6fa397913d2c6d"
+    },
+    {
+      "path": "模板/组件设计与能力契约.md",
+      "bytes": 2163,
+      "sha256": "face7f0c52173858d8de67c10637870b8f339f0944ec74c251edbca91425cd33"
+    },
+    {
+      "path": "模板/需求变更与文档矩阵.md",
+      "bytes": 1475,
+      "sha256": "ce35a8cb687fe698928fb40965a78c3bb6f76bba8e9cc867f659305320453dbf"
+    },
+    {
+      "path": "模板/项目接入清单.md",
+      "bytes": 1817,
+      "sha256": "d105fcf6c65eb19690cf72a9ca5dada92bea1f43c0b453fe89a36ddf9f319cc4"
+    },
+    {
+      "path": "模板/验收与实施记录.md",
+      "bytes": 1541,
+      "sha256": "9f5193a21efed1067cd82878909b233b1d2e715b06f4eebd1afabdcc9ee83561"
+    },
+    {
+      "path": "通用规范/01-协作授权与任务范围.md",
+      "bytes": 2423,
+      "sha256": "572631b1bf263ecab8c69ddf71419793c0d0ed7e1ff2e077904b62f248afb0bc"
+    },
+    {
+      "path": "通用规范/02-目录文档与工作流.md",
+      "bytes": 2546,
+      "sha256": "cc415d51036ed2c307b339099e7ea83f8491983187352fc1338bc39ca43d2aea"
+    },
+    {
+      "path": "通用规范/03-公共组件复用与变更.md",
+      "bytes": 1943,
+      "sha256": "e18777d372637b3e83700efbc1c1f996d45ca067b91c65f8ac0eb2165816193b"
+    },
+    {
+      "path": "通用规范/04-编码风格与接口数据.md",
+      "bytes": 2844,
+      "sha256": "d7b0cb0a3760ae77ba15387cf28648fb39eef8cb1c1449428fa16f95b8c5d0a5"
+    },
+    {
+      "path": "通用规范/05-UI原型与能力契约.md",
+      "bytes": 3076,
+      "sha256": "54e3579dedc52475cd6101d0e73eec9a42f75e19ddef8bf979900fc0c8ce6ac8"
+    },
+    {
+      "path": "通用规范/06-验证评审与交付.md",
+      "bytes": 2466,
+      "sha256": "8f5eb998631d1c3b643df5949bbf35a9ac6cbd0051993b97f0570a98e3246492"
+    },
+    {
+      "path": "通用规范/07-安全版本管理与发布.md",
+      "bytes": 2216,
+      "sha256": "32e56134daced6de1b522725fe4b96f247affc53fd8bc7a273b6829eb49246ec"
+    },
+    {
+      "path": "通用规范/08-代理长测与资源管理.md",
+      "bytes": 2737,
+      "sha256": "8e5f5b87c28d7dc541114d8847f5bfdad575f0697dd64e3ee4dc2c4a392ac3b3"
+    }
+  ],
+  "sourceVersions": []
+}
